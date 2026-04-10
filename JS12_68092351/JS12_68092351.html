@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>68092351 Phatcharaporn Rattanamongkolmunee 003</title>
+</head>
+<body>
+    <h1>การเปลี่ยนรูปภาพเเบบสุ่ม</h1>
+   <p><img id="cake" src="cake1.jpg" width="640" height="426" alt="ケーキ"></p>
+   <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit, Expedita, quam minus consequatur fuga sequi cum quibusdam sed vero debitis nisi</p>
+<input type="button" value="เปลี่ยนรูปเค้ก" onclick="changeSrc()">
+
+<script>
+   const images = ["cake1.jpg", "cake2.jpg", "cake3.jpg", "cake4.jpg"];
+
+
+    function changeSrc() {
+        const randomIndex = Math.floor(Math.random() * images.length);
+        document.getElementById("cake").setAttribute("src", images[randomIndex]);
+    }
+</script>
+</body>
+</html>
